@@ -1,2 +1,2 @@
-# Actualizaci-n-
+# Actualizacion
 Actualizacion mediante enlace
